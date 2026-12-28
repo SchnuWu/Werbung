@@ -9,7 +9,9 @@ abtauthprd.samsungcloudsolution.com
 acr-eu-prd.samsungcloud.tv
 acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
+ad-delivery.net
 adblade.com
+adblockrecovery.com
 adbutler.com
 adcell.de
 adcolony.com
@@ -20,6 +22,7 @@ adfox.yandex.ru
 adfstat.yandex.ru
 adition.com
 adjust.com
+admiral.com
 admob.com
 adnxs.com
 adroll.com
@@ -84,19 +87,23 @@ assoc-amazon.de
 atinternet.com
 audience-network.facebook.com
 awin1.com
+b2c.com
 barilliance.com
 bat.bing.com
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 belboon.com
 bidswitch.net
+bild-ads.de
 bkrtx.com
+blockthrough.com
 bluekai.com
 books-analytics-events.apple.com
 branch.io
 braze.com
 brightroll.com
 broadstreetads.com
+btloader.com
 bugsnag.com
 business-api.tiktok.com
 byteoversea.com
@@ -166,6 +173,7 @@ freewheel.tv
 fullstory.com
 fyber.com
 gemini.yahoo.com
+getadmiral.com
 globalapi.ad.xiaomi.com
 google-analytics.com
 googleadservices.com
@@ -184,6 +192,7 @@ hs-analytics.net
 hs-banner.com
 hsadspixel.net
 hscollectedforms.net
+html-load.com
 hubspot.com
 iad.apple.com
 iadcontent.apple.com
@@ -221,6 +230,7 @@ lijit.com
 linksynergy.com
 list-manage.com
 liveramp.com
+loaded-html.com
 log-config.samsungacr.com
 log-ingestion-eu.samsungacr.com
 log-ingestion.samsungacr.com
@@ -273,6 +283,8 @@ osb-eusvc.samsungqbe.com
 outbrain.com
 outbrainimg.com
 pagead2.googlesyndication.com
+pagefair.com
+pagefair.net
 pangle.io
 pardot.com
 parsely.com

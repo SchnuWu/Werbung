@@ -22,7 +22,6 @@ adfstat.yandex.ru
 adjust.com
 adm.fwmrm.net
 admob.com
-adnxs.com
 adroll.com
 ads-twitter.com
 ads.bild.de
@@ -86,7 +85,6 @@ applovin.com
 appmetrica.yandex.ru
 appnexus.com
 appsflyer.com
-asadcdn.com
 assoc-amazon.com
 assoc-amazon.de
 atinternet.com
@@ -203,7 +201,6 @@ inner-active.mobi
 innovid.com
 insider.com
 integralads.com
-ioam.de
 iponweb.net
 ironsrc.com
 iterable.com

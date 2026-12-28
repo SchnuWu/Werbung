@@ -1,5 +1,4 @@
 2mdn.net
-2o7.net
 33across.com
 7eer.net
 aax-eu.amazon-adsystem.com
@@ -17,10 +16,8 @@ adcell.de
 adcolony.com
 addthis.com
 addtoany.com
-adform.net
 adfox.yandex.ru
 adfstat.yandex.ru
-adition.com
 adjust.com
 admiral.com
 admob.com
@@ -77,7 +74,6 @@ anrdoezrs.net
 api-adservices.apple.com
 app-measurement.com
 app.link
-appboy.com
 applovin.com
 appmetrica.yandex.ru
 appnexus.com
@@ -100,7 +96,6 @@ blockthrough.com
 bluekai.com
 books-analytics-events.apple.com
 branch.io
-braze.com
 brightroll.com
 broadstreetads.com
 btloader.com
@@ -111,8 +106,6 @@ ca.iadsdk.apple.com
 casalemedia.com
 certona.net
 cf.iadsdk.apple.com
-chartbeat.com
-chartbeat.net
 chartboost.com
 cj.com
 clarity.ms
@@ -126,7 +119,6 @@ content.ad
 contextweb.com
 cookiebot.com
 cookielaw.org
-crashlytics.com
 crazyegg.com
 criteo.com
 criteo.de
@@ -139,7 +131,6 @@ data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
 demdex.net
-didomi.io
 disqusads.com
 districtm.io
 doubleclick.net
@@ -149,7 +140,6 @@ drawbridge.com
 dynamicyield.com
 effiliation.com
 eloqua.com
-emetriq.de
 emjcd.com
 epom.com
 eulerian.net
@@ -165,7 +155,6 @@ eyeota.net
 fastclick.com
 fastclick.net
 financeads.net
-firebase-settings.crashlytics.com
 flashtalking.com
 fls-eu.amazon.de
 fls-na.amazon.com
@@ -175,10 +164,8 @@ fyber.com
 gemini.yahoo.com
 getadmiral.com
 globalapi.ad.xiaomi.com
-google-analytics.com
 googleadservices.com
 googlesyndication.com
-googletagmanager.com
 googletagservices.com
 gpm.samsungqbe.com
 graph.facebook.com
@@ -208,11 +195,9 @@ inner-active.mobi
 innovid.com
 insider.com
 integralads.com
-ioam.de
 iponweb.net
 ironsrc.com
 iterable.com
-ivwbox.de
 jdoqocy.com
 kameleoon.eu
 kargo.com
@@ -249,7 +234,6 @@ mediarithmics.com
 meetrics.net
 metrics.apple.com
 metrics.data.hicloud.com
-metrics.icloud.com
 metrics.mzstatic.com
 metrics2.data.hicloud.com
 metrika.yandex.ru
@@ -265,14 +249,11 @@ mouseflow.com
 narrativ.com
 netaffiliation.com
 neustar.biz
-newrelic.com
 nosto.com
 notes-analytics-events.apple.com
-nr-data.net
 nuggad.net
 offerwall.yandex.net
 ojrq.net
-omtrdc.net
 onesignal.com
 onetrust.com
 open.oneplus.net
@@ -330,13 +311,10 @@ samsungelectronics.com
 samsungrm.net
 samsungtvads.com
 sc-static.net
-scorecardresearch.com
 sdkconfig.ad.intl.xiaomi.com
 sdkconfig.ad.xiaomi.com
 searchspring.net
 securemetrics.apple.com
-segment.com
-segment.io
 sendgrid.net
 sentry.io
 serving-sys.com
@@ -352,9 +330,7 @@ smaato.net
 smartadserver.com
 snap.licdn.com
 sonobi.com
-sourcepoint.com
 sovrn.com
-sp-prod.net
 spotx.tv
 spotxchange.com
 sso.internetat.tv
@@ -363,7 +339,6 @@ static.ads-twitter.com
 stats.wp.com
 steelhousemedia.com
 stocks-analytics-events.apple.com
-stroeer.de
 superclix.de
 swrve.com
 taboola.com
@@ -397,7 +372,6 @@ unityads.unity3d.com
 unrulymedia.com
 urbanairship.com
 useinsider.com
-usercentrics.eu
 ut.iadsdk.apple.com
 vd.emp.prd.s3.amazonaws.com
 vdterms.samsungcloudsolution.com
@@ -414,7 +388,6 @@ weborama.fr
 widgets.pinterest.com
 woopra.com
 xiti.com
-xp.apple.com
 yieldlab.net
 yieldmo.com
 youtube.cleverads.vn

@@ -2,9 +2,6 @@
 33across.com
 7eer.net
 abtasty.com
-acr-eu-prd.samsungcloud.tv
-acr-us-prd.samsungcloud.tv
-acr0.samsungcloudsolution.com
 ad-delivery.net
 ad.71i.de
 ad.bild.de
@@ -47,7 +44,6 @@ adserver.n-tv.de
 adserver.rtl.de
 adservice.google.com
 adservice.google.de
-adsfs.oppomobile.com
 adspirit.de
 adswizz.com
 adtago.s3.amazonaws.com
@@ -58,7 +54,6 @@ advertising.com
 advertising.yahoo.com
 advertising.yandex.ru
 advice-ads.s3.amazonaws.com
-adx.ads.oppomobile.com
 adzerk.net
 affiliationjs.s3.amazonaws.com
 affilinet.de
@@ -96,8 +91,6 @@ ay.delivery
 b2c.com
 barilliance.com
 bat.bing.com
-bdapi-ads.realmemobile.com
-bdapi-in-ads.realmemobile.com
 belboon.com
 bidswitch.net
 bild-ads.de
@@ -120,7 +113,6 @@ cj.com
 clarity.ms
 clerk.io
 clevertap.com
-click.oneplus.cn
 confiant-integrations.net
 config.samsungads.com
 connect.facebook.net
@@ -136,9 +128,6 @@ ct.pinterest.com
 d.reddit.com
 daisycon.com
 data.bild.de
-data.mistat.india.xiaomi.com
-data.mistat.rus.xiaomi.com
-data.mistat.xiaomi.com
 demdex.net
 df-srv.de
 disqusads.com
@@ -164,7 +153,6 @@ extmaps-api.yandex.net
 eyeota.net
 fastclick.com
 fastclick.net
-fe-libs.abs-prd.s.joyn.de
 financeads.net
 flashtalking.com
 fls-eu.amazon.de
@@ -173,14 +161,11 @@ fullstory.com
 fwmrm.net
 fyber.com
 gemini.yahoo.com
-globalapi.ad.xiaomi.com
 googleadservices.com
 googlesyndication.com
 googletagmanager.com
 googletagservices.com
-gpm.samsungqbe.com
 graph.facebook.com
-grs.hicloud.com
 gumgum.com
 hasoffers.com
 heapanalytics.com
@@ -199,7 +184,6 @@ id5-sync.com
 impactradius.com
 imrworldwide.com
 indexww.com
-infolink.pavv.co.kr
 inmobi.com
 inner-active.mobi
 innovid.com
@@ -226,11 +210,7 @@ lijit.com
 linksynergy.com
 list-manage.com
 liveramp.com
-log-config.samsungacr.com
-log-ingestion-eu.samsungacr.com
-log-ingestion.samsungacr.com
 log.pinterest.com
-logbak.hicloud.com
 logrocket.com
 lotame.com
 marketo.net
@@ -241,10 +221,8 @@ mediarithmics.com
 meetrics.net
 metrics.apple.com
 metrics.bild.de
-metrics.data.hicloud.com
 metrics.mzstatic.com
 metrics.n-tv.de
-metrics2.data.hicloud.com
 metrika.yandex.ru
 mgid.com
 millennialmedia.com
@@ -265,7 +243,6 @@ nuggad.net
 offerwall.yandex.net
 ojrq.net
 onesignal.com
-open.oneplus.net
 openx.net
 optimizely.com
 orbidder.otto.de
@@ -275,7 +252,6 @@ pangle.io
 pardot.com
 parsely.com
 partnerize.com
-pavv.co.kr
 perfectaudience.com
 permutive.app
 pippio.com
@@ -294,7 +270,6 @@ quantcount.com
 quantserve.com
 qwapi.apple.com
 raygun.io
-rd.samsungadhub.com
 rereddit.com
 retailads.net
 retargeter.com
@@ -316,8 +291,6 @@ samsungrm.net
 samsungtvads.com
 sc-static.net
 scripts.mediaimpact.de
-sdkconfig.ad.intl.xiaomi.com
-sdkconfig.ad.xiaomi.com
 searchspring.net
 securemetrics.apple.com
 serving-sys.com
@@ -335,7 +308,6 @@ smartclip.de
 smartclip.net
 snap.licdn.com
 sonobi.com
-source-router.abs-prd.s.joyn.de
 sovrn.com
 spotx.tv
 spotxchange.com
@@ -365,9 +337,6 @@ track.n-tv.de
 track.prosiebensat1.de
 track.rtl.de
 tracking.bild.de
-tracking.intl.miui.com
-tracking.miui.com
-tracking.rus.miui.com
 trackjs.com
 tradetracker.net
 tremorhub.com
@@ -384,7 +353,6 @@ useinsider.com
 ut.iadsdk.apple.com
 utiq.bild.de
 v.fwmrm.net
-vd.emp.prd.s3.amazonaws.com
 verve.com
 videoamp.com
 viglink.com

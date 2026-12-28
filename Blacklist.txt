@@ -7,6 +7,7 @@ acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
 ad-delivery.net
 ad.71i.de
+ad.bild.de
 ad.n-tv.de
 ad.rtl.de
 adalliance.io
@@ -41,6 +42,7 @@ ads.youtube.com
 adsafeprotected.com
 adscale.de
 adserver.71i.de
+adserver.mediaimpact.de
 adserver.n-tv.de
 adserver.rtl.de
 adservice.google.com
@@ -85,6 +87,7 @@ applovin.com
 appmetrica.yandex.ru
 appnexus.com
 appsflyer.com
+as.bild.de
 assoc-amazon.com
 assoc-amazon.de
 atinternet.com
@@ -109,6 +112,7 @@ byteoversea.com
 c-i.as
 ca.iadsdk.apple.com
 casalemedia.com
+cdn.mediaimpact.de
 certona.net
 cf.iadsdk.apple.com
 chartboost.com
@@ -311,6 +315,7 @@ samsungads.com
 samsungrm.net
 samsungtvads.com
 sc-static.net
+scripts.mediaimpact.de
 sdkconfig.ad.intl.xiaomi.com
 sdkconfig.ad.xiaomi.com
 searchspring.net
@@ -343,6 +348,7 @@ superclix.de
 swrve.com
 taboola.com
 taboolasyndication.com
+tags.tiqcdn.com
 tapad.com
 tapjoy.com
 teads.tv
@@ -354,6 +360,7 @@ tkqlhce.com
 tr.iadsdk.apple.com
 tr.snapchat.com
 tracdelight.com
+track.bild.de
 track.n-tv.de
 track.prosiebensat1.de
 track.rtl.de

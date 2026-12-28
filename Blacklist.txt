@@ -7,7 +7,6 @@ acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
 ad-delivery.net
 ad.n-tv.de
-ad.sxp.smartclip.net
 adalliance.io
 adblade.com
 adbutler.com
@@ -75,7 +74,6 @@ analytics.yahoo.com
 analyticsengine.s3.amazonaws.com
 anrdoezrs.net
 api-adservices.apple.com
-api.permutive.app
 app-measurement.com
 app.link
 applovin.com
@@ -88,18 +86,15 @@ assoc-amazon.de
 atinternet.com
 audience-network.facebook.com
 awin1.com
-axelspringer.de
 b2c.com
 barilliance.com
 bat.bing.com
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 belboon.com
-bid.sxp.smartclip.net
 bidswitch.net
 bild-ads.de
 bkrtx.com
-bls.adalliance.io
 bluekai.com
 books-analytics-events.apple.com
 branch.io
@@ -111,7 +106,6 @@ byteoversea.com
 c-i.as
 ca.iadsdk.apple.com
 casalemedia.com
-cdn.smartclip.net
 certona.net
 cf.iadsdk.apple.com
 chartboost.com
@@ -138,7 +132,6 @@ data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
 demdex.net
-des.smartclip.net
 df-srv.de
 disqusads.com
 districtm.io
@@ -152,8 +145,6 @@ eloqua.com
 emjcd.com
 emsservice.de
 epom.com
-eu-data.kameleoon.io
-eu-west-1-rtb.gumgum.com
 eulerian.net
 events.redditmedia.com
 events.samsungads.com
@@ -181,7 +172,6 @@ googletagservices.com
 gpm.samsungqbe.com
 graph.facebook.com
 grs.hicloud.com
-guj.de
 gumgum.com
 hasoffers.com
 heapanalytics.com
@@ -200,7 +190,6 @@ id5-sync.com
 impactradius.com
 imrworldwide.com
 indexww.com
-infinity-c39.youboranqs01.com
 infolink.pavv.co.kr
 inmobi.com
 inner-active.mobi
@@ -346,18 +335,15 @@ spotx.tv
 spotxchange.com
 startappservice.com
 static.ads-twitter.com
-stats.smartclip.net
 stats.wp.com
 steelhousemedia.com
 stocks-analytics-events.apple.com
 superclix.de
 swrve.com
-sync.search.spotxchange.com
 taboola.com
 taboolasyndication.com
 tapad.com
 tapjoy.com
-targeted-config.samsungads.com
 teads.tv
 technical-service.net
 temelio.com
@@ -405,7 +391,6 @@ woopra.com
 xiti.com
 yieldlab.net
 yieldmo.com
-youboranqs01.com
 youtube.cleverads.vn
 zanox.com
 zeotap.com

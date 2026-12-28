@@ -1,8 +1,6 @@
 2mdn.net
 33across.com
 7eer.net
-aax-eu.amazon-adsystem.com
-aax-us-east.amazon-adsystem.com
 abtasty.com
 abtauthprd.samsungcloudsolution.com
 acr-eu-prd.samsungcloud.tv
@@ -10,7 +8,6 @@ acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
 ad-delivery.net
 adblade.com
-adblockrecovery.com
 adbutler.com
 adcell.de
 adcolony.com
@@ -19,11 +16,11 @@ addtoany.com
 adfox.yandex.ru
 adfstat.yandex.ru
 adjust.com
-admiral.com
 admob.com
 adnxs.com
 adroll.com
 ads-twitter.com
+ads.bild.de
 ads.google.com
 ads.linkedin.com
 ads.opera.com
@@ -78,6 +75,7 @@ applovin.com
 appmetrica.yandex.ru
 appnexus.com
 appsflyer.com
+asadcdn.com
 assoc-amazon.com
 assoc-amazon.de
 atinternet.com
@@ -92,13 +90,11 @@ belboon.com
 bidswitch.net
 bild-ads.de
 bkrtx.com
-blockthrough.com
 bluekai.com
 books-analytics-events.apple.com
 branch.io
 brightroll.com
 broadstreetads.com
-btloader.com
 bugsnag.com
 business-api.tiktok.com
 byteoversea.com
@@ -114,11 +110,8 @@ clevertap.com
 click.oneplus.cn
 config.samsungads.com
 connect.facebook.net
-consensu.org
 content.ad
 contextweb.com
-cookiebot.com
-cookielaw.org
 crazyegg.com
 criteo.com
 criteo.de
@@ -127,6 +120,7 @@ crwdcntrl.net
 ct.pinterest.com
 d.reddit.com
 daisycon.com
+data.bild.de
 data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
@@ -147,7 +141,6 @@ events.redditmedia.com
 events.samsungads.com
 everesttech.net
 evergage.com
-evidon.com
 evyy.net
 exelator.com
 extmaps-api.yandex.net
@@ -162,7 +155,6 @@ freewheel.tv
 fullstory.com
 fyber.com
 gemini.yahoo.com
-getadmiral.com
 globalapi.ad.xiaomi.com
 googleadservices.com
 googlesyndication.com
@@ -179,7 +171,6 @@ hs-analytics.net
 hs-banner.com
 hsadspixel.net
 hscollectedforms.net
-html-load.com
 hubspot.com
 iad.apple.com
 iadcontent.apple.com
@@ -215,7 +206,6 @@ lijit.com
 linksynergy.com
 list-manage.com
 liveramp.com
-loaded-html.com
 log-config.samsungacr.com
 log-ingestion-eu.samsungacr.com
 log-ingestion.samsungacr.com
@@ -223,7 +213,6 @@ log.pinterest.com
 logbak.hicloud.com
 logrocket.com
 lotame.com
-mads.amazon-adsystem.com
 mailchimp.com
 mandrillapp.com
 marketo.net
@@ -233,6 +222,7 @@ mediamath.com
 mediarithmics.com
 meetrics.net
 metrics.apple.com
+metrics.bild.de
 metrics.data.hicloud.com
 metrics.mzstatic.com
 metrics2.data.hicloud.com
@@ -255,7 +245,6 @@ nuggad.net
 offerwall.yandex.net
 ojrq.net
 onesignal.com
-onetrust.com
 open.oneplus.net
 openx.net
 optimizely.com
@@ -263,9 +252,6 @@ osb-apps.samsungqbe.com
 osb-eusvc.samsungqbe.com
 outbrain.com
 outbrainimg.com
-pagead2.googlesyndication.com
-pagefair.com
-pagefair.net
 pangle.io
 pardot.com
 parsely.com
@@ -276,7 +262,6 @@ pippio.com
 pixel.facebook.com
 plista.com
 prf.hn
-privacy-mgmt.com
 pubmatic.com
 pubnative.net
 pulsepoint.com
@@ -354,6 +339,7 @@ tkqlhce.com
 tr.iadsdk.apple.com
 tr.snapchat.com
 tracdelight.com
+tracking.bild.de
 tracking.intl.miui.com
 tracking.miui.com
 tracking.rus.miui.com
@@ -364,7 +350,6 @@ tremorhub.com
 triplelift.com
 trk.pinterest.com
 trk2.pinterest.com
-trustarc.com
 tune.com
 turn.com
 undertone.com
@@ -373,6 +358,7 @@ unrulymedia.com
 urbanairship.com
 useinsider.com
 ut.iadsdk.apple.com
+utiq.bild.de
 vd.emp.prd.s3.amazonaws.com
 vdterms.samsungcloudsolution.com
 verve.com

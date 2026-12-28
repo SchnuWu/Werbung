@@ -72,6 +72,7 @@ analytics.yahoo.com
 analyticsengine.s3.amazonaws.com
 anrdoezrs.net
 api-adservices.apple.com
+api.permutive.app
 app-measurement.com
 app.link
 applovin.com
@@ -93,6 +94,7 @@ belboon.com
 bidswitch.net
 bild-ads.de
 bkrtx.com
+bls.adalliance.io
 bluekai.com
 books-analytics-events.apple.com
 branch.io
@@ -140,6 +142,8 @@ eloqua.com
 emjcd.com
 emsservice.de
 epom.com
+eu-data.kameleoon.io
+eu-west-1-rtb.gumgum.com
 eulerian.net
 events.redditmedia.com
 events.samsungads.com
@@ -184,6 +188,7 @@ id5-sync.com
 impactradius.com
 imrworldwide.com
 indexww.com
+infinity-c39.youboranqs01.com
 infolink.pavv.co.kr
 inmobi.com
 inner-active.mobi
@@ -197,6 +202,7 @@ iterable.com
 ivwbox.de
 jdoqocy.com
 kameleoon.eu
+kameleoon.io
 kargo.com
 kevel.co
 kissmetrics.com
@@ -254,6 +260,7 @@ onesignal.com
 open.oneplus.net
 openx.net
 optimizely.com
+orbidder.otto.de
 outbrain.com
 outbrainimg.com
 pangle.io
@@ -262,9 +269,11 @@ parsely.com
 partnerize.com
 pavv.co.kr
 perfectaudience.com
+permutive.app
 pippio.com
 pixel.facebook.com
 plista.com
+prebid.cwi.re
 prf.hn
 pubmatic.com
 pubnative.net
@@ -377,6 +386,7 @@ woopra.com
 xiti.com
 yieldlab.net
 yieldmo.com
+youboranqs01.com
 youtube.cleverads.vn
 zanox.com
 zeotap.com

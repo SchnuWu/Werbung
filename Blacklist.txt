@@ -2,7 +2,6 @@
 33across.com
 7eer.net
 abtasty.com
-abtauthprd.samsungcloudsolution.com
 acr-eu-prd.samsungcloud.tv
 acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
@@ -52,7 +51,6 @@ agkn.com
 airbrake.io
 airship.com
 algolia.net
-amauthprd.samsungcloudsolution.com
 amazon-adsystem.com
 amazonaax.com
 amazonclix.com
@@ -151,7 +149,6 @@ financeads.net
 flashtalking.com
 fls-eu.amazon.de
 fls-na.amazon.com
-freewheel.tv
 fullstory.com
 fyber.com
 gemini.yahoo.com
@@ -199,7 +196,6 @@ kochava.com
 kqzyfj.com
 krxd.net
 kwanko.com
-lcprd1.samsungcloudsolution.net
 leanplum.com
 ligatus.com
 lijit.com
@@ -248,8 +244,6 @@ onesignal.com
 open.oneplus.net
 openx.net
 optimizely.com
-osb-apps.samsungqbe.com
-osb-eusvc.samsungqbe.com
 outbrain.com
 outbrainimg.com
 pangle.io
@@ -291,8 +285,6 @@ salesforceiq.com
 samsungacr.com
 samsungadhub.com
 samsungads.com
-samsungcloudsolution.net
-samsungelectronics.com
 samsungrm.net
 samsungtvads.com
 sc-static.net
@@ -318,7 +310,6 @@ sonobi.com
 sovrn.com
 spotx.tv
 spotxchange.com
-sso.internetat.tv
 startappservice.com
 static.ads-twitter.com
 stats.wp.com
@@ -360,7 +351,6 @@ useinsider.com
 ut.iadsdk.apple.com
 utiq.bild.de
 vd.emp.prd.s3.amazonaws.com
-vdterms.samsungcloudsolution.com
 verve.com
 videoamp.com
 viglink.com

@@ -7,6 +7,7 @@ acr-us-prd.samsungcloud.tv
 acr0.samsungcloudsolution.com
 ad-delivery.net
 ad.n-tv.de
+ad.sxp.smartclip.net
 adalliance.io
 adblade.com
 adbutler.com
@@ -18,6 +19,7 @@ adform.net
 adfox.yandex.ru
 adfstat.yandex.ru
 adjust.com
+adm.fwmrm.net
 admob.com
 adnxs.com
 adroll.com
@@ -93,6 +95,7 @@ bat.bing.com
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 belboon.com
+bid.sxp.smartclip.net
 bidswitch.net
 bild-ads.de
 bkrtx.com
@@ -108,6 +111,7 @@ byteoversea.com
 c-i.as
 ca.iadsdk.apple.com
 casalemedia.com
+cdn.smartclip.net
 certona.net
 cf.iadsdk.apple.com
 chartboost.com
@@ -134,6 +138,7 @@ data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
 demdex.net
+des.smartclip.net
 df-srv.de
 disqusads.com
 districtm.io
@@ -165,6 +170,7 @@ flashtalking.com
 fls-eu.amazon.de
 fls-na.amazon.com
 fullstory.com
+fwmrm.net
 fyber.com
 gemini.yahoo.com
 globalapi.ad.xiaomi.com
@@ -332,6 +338,7 @@ skimlinks.com
 skimresources.com
 smaato.net
 smartadserver.com
+smartclip.net
 snap.licdn.com
 sonobi.com
 sovrn.com
@@ -339,11 +346,13 @@ spotx.tv
 spotxchange.com
 startappservice.com
 static.ads-twitter.com
+stats.smartclip.net
 stats.wp.com
 steelhousemedia.com
 stocks-analytics-events.apple.com
 superclix.de
 swrve.com
+sync.search.spotxchange.com
 taboola.com
 taboolasyndication.com
 tapad.com
@@ -379,6 +388,7 @@ urbanairship.com
 useinsider.com
 ut.iadsdk.apple.com
 utiq.bild.de
+v.fwmrm.net
 vd.emp.prd.s3.amazonaws.com
 verve.com
 videoamp.com

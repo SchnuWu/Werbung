@@ -40,6 +40,7 @@ adservice.google.com
 adservice.google.de
 adsfs.oppomobile.com
 adspirit.de
+adswizz.com
 adtago.s3.amazonaws.com
 adtech.yahooinc.com
 advertising-api-eu.amazon.com
@@ -85,6 +86,7 @@ assoc-amazon.de
 atinternet.com
 audience-network.facebook.com
 awin1.com
+axelspringer.de
 b2c.com
 barilliance.com
 bat.bing.com
@@ -103,6 +105,7 @@ broadstreetads.com
 bugsnag.com
 business-api.tiktok.com
 byteoversea.com
+c-i.as
 ca.iadsdk.apple.com
 casalemedia.com
 certona.net
@@ -113,6 +116,7 @@ clarity.ms
 clerk.io
 clevertap.com
 click.oneplus.cn
+confiant-integrations.net
 config.samsungads.com
 connect.facebook.net
 content.ad
@@ -130,6 +134,7 @@ data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
 demdex.net
+df-srv.de
 disqusads.com
 districtm.io
 doubleclick.net
@@ -165,6 +170,7 @@ gemini.yahoo.com
 globalapi.ad.xiaomi.com
 googleadservices.com
 googlesyndication.com
+googletagmanager.com
 googletagservices.com
 gpm.samsungqbe.com
 graph.facebook.com
@@ -248,6 +254,7 @@ moengage.com
 monetate.net
 mopub.com
 mouseflow.com
+mxpnl.com
 narrativ.com
 netaffiliation.com
 neustar.biz
@@ -296,6 +303,7 @@ revive-adserver.net
 rewardstyle.com
 rhythmone.com
 richrelevance.com
+ringieraxelspringer.tech
 rlcdn.com
 rollbar.com
 rstyle.me
@@ -342,6 +350,7 @@ tapad.com
 tapjoy.com
 targeted-config.samsungads.com
 teads.tv
+technical-service.net
 temelio.com
 tenjin.io
 timeonegroup.com

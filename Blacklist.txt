@@ -57,7 +57,6 @@ affilinet.de
 agkn.com
 airbrake.io
 airship.com
-algolia.net
 amazon-adsystem.com
 amazonaax.com
 amazonclix.com
@@ -85,7 +84,6 @@ assoc-amazon.com
 assoc-amazon.de
 atinternet.com
 audience-network.facebook.com
-awin1.com
 ay.delivery
 b2c.com
 barilliance.com
@@ -101,7 +99,6 @@ books-analytics-events.apple.com
 branch.io
 brightroll.com
 broadstreetads.com
-bugsnag.com
 business-api.tiktok.com
 byteoversea.com
 c-i.as
@@ -226,8 +223,6 @@ log.pinterest.com
 logbak.hicloud.com
 logrocket.com
 lotame.com
-mailchimp.com
-mandrillapp.com
 marketo.net
 mathtag.com
 media.net
@@ -288,7 +283,6 @@ quantcast.com
 quantcount.com
 quantserve.com
 qwapi.apple.com
-rakuten.com
 raygun.io
 rd.samsungadhub.com
 rereddit.com
@@ -315,8 +309,6 @@ sdkconfig.ad.intl.xiaomi.com
 sdkconfig.ad.xiaomi.com
 searchspring.net
 securemetrics.apple.com
-sendgrid.net
-sentry.io
 serving-sys.com
 sharethis.com
 sharethrough.com
@@ -360,7 +352,6 @@ tracking.intl.miui.com
 tracking.miui.com
 tracking.rus.miui.com
 trackjs.com
-tradedoubler.com
 tradetracker.net
 tremorhub.com
 triplelift.com

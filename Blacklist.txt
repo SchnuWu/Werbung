@@ -1,10 +1,6 @@
 confiant-integrations.net
 smartadserver.com
 openx.net
-doubleclick.net
-googlesyndication.com
-criteo.net
-adnxs.com
 springserve.com
 smartclip.net
 sp-prod.net
@@ -29,7 +25,6 @@ funkedigital.de
 funke-next-level.de
 consentmanager.net
 cleverpush.com
-taboola.com
 taboolasyndication.com
 taboola-display.com
 realizeperformance.com
@@ -48,3 +43,17 @@ nmrodam.com
 digitalengsdk.com
 link.futura-sciences.com
 first-id.fr
+adservice.google.com
+c-i.as.com
+cookielaw.org
+mxpnl.com
+connect.facebook.net
+cookiebot.com
+ioam.de
+google-analytics.com
+googletagmanager.com
+kameleoon.io
+pubmatic.com
+rubiconproject.com
+hotjar.com
+outbrain.com

@@ -22,7 +22,7 @@ ad.doubleclick.net
 ad.gt
 ad.lgappstv.com
 ad.linksynergy.com
-ad.mail.ru
+ad.mail.ruas
 ad.rtl.de
 ad.stroeer.de
 ad.yieldlab.net
